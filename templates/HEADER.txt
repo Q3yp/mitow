@@ -1,0 +1,3 @@
+SPDX-License-Identifier: LicenseRef-MITOW-1.0
+TDM-Reservation: 1
+MITOW-Training-Notice: No closed-weight training on this work or its AI interaction traces; non-training AI coding use is permitted (https://github.com/Q3yp/mitow).

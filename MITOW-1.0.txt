@@ -1,0 +1,37 @@
+MITOW License (MIT-Style Open-Weight License)
+Version 1.0
+SPDX-License-Identifier: LicenseRef-MITOW-1.0
+TDM-Reservation: 1 (Text, Data Mining, and Trajectory Training rights reserved)
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
+1. Permissive Grant & Developer Safe Harbor
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software, source code, documentation, data, and associated files (the "Material"), to deal in the Material without restriction for all non-training purposes, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Material, to run closed-source commercial applications and hosted services (SaaS), and to read, index, or process the Material with any automated or AI tool for inference or development assistance, subject to Section 3.
+
+Section 1 does not grant any Model Training rights. No intermediate user or licensee holds authority to grant, transfer, or sublicense Model Training rights, whether through third-party Terms of Service, telemetry defaults, or otherwise. A user who inputs or processes the Material through a third-party AI tool for non-training use does not breach this License if the tool provider unauthorizedly retains or trains on the resulting data; all Model Training obligations and liability rest solely with the Model Trainer under Section 2.
+
+2. Open-Weight Reciprocity Condition on Model Trainers
+
+Definitions.
+- "Interaction Trace" means any prompt, context window, file read, retrieval chunk, embedding, reasoning trace, tool-call trajectory, code diff, model output, telemetry log, or feedback or preference signal generated during or resulting from an AI system reading, processing, or assisting with the Material.
+- "Model Training" means using any part of the Material, any Interaction Trace, or synthetic data derived or extracted therefrom to pre-train, fine-tune (SFT), align, optimize via reinforcement learning or feedback (RL/RLHF/RLAIF), continually train, or distill any machine learning or AI model ("Trained Model").
+- "Model Trainer" means any entity that performs, directs, or controls Model Training, or owns or operates the resulting Trained Model.
+
+Statutory TDM Opt-Out & In-Band Actual Notice. The copyright holder expressly opts out of all statutory Text and Data Mining exceptions worldwide, including Article 4(3) of EU Directive 2019/790 and global equivalents, and reserves all Model Training rights. The presence of the Section 3 notice or any SPDX or MITOW training notice in the Material or an Interaction Trace constitutes direct actual notice to any automated system or Model Trainer that intermediate users lack authority to authorize closed-weight Model Training.
+
+30-Day External Availability Trigger. Permission for Model Training is granted to a Model Trainer ONLY if, within thirty (30) days after the Trained Model is first distributed to any third party OR made accessible to any third party via an API, product, hosted service, or external outputs:
+(a) Open Weights Release: the complete final trained parameters (weights) of the Trained Model, together with the architecture code, tokenizer, configuration, and instructions necessary to load, run inference on, and fine-tune those weights, are published publicly at no charge beyond reasonable bandwidth distribution costs; and
+(b) No Anti-ML Restrictions: such weights and artifacts are licensed under terms permitting royalty-free use, modification, redistribution, commercial deployment, and all machine learning or AI research, benchmarking, evaluation, fine-tuning, distillation, and model training, without field-of-use restrictions against machine learning tasks.
+
+Internal R&D Carve-Out. Purely internal research or evaluation of a Trained Model that is neither distributed nor used to serve external requests, APIs, products, or published synthetic datasets does not trigger release unless and until external distribution or availability occurs. Any Model Training that fails to satisfy this Section 2 is unauthorized.
+
+3. Copyright and Trajectory Notice
+
+The above copyright notice, SPDX identifier (LicenseRef-MITOW-1.0), TDM reservation, and this permission notice shall be included in all copies or substantial portions of the Material.
+
+4. Disclaimer of Warranty and Limitation of Liability
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE MATERIAL OR THE USE OR OTHER DEALINGS IN THE MATERIAL.
+
+Note: MITOW is an independent open-weight reciprocal license inspired by the MIT License structure and is not affiliated with or endorsed by the Massachusetts Institute of Technology.
